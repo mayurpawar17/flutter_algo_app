@@ -5,13 +5,13 @@
 ### Clone Repository
 
 ```bash
-git clone https://github.com/yourusername/project-name.git
+git clone https://github.com/mayurpawar17/flutter_algo_app.git
 ```
 
 ### Navigate to Project
 
 ```bash
-cd project-name
+cd flutter_algo_app
 ```
 
 ### Install Dependencies
