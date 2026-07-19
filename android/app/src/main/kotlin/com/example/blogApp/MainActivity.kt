@@ -1,4 +1,4 @@
-package com.example.flutter_alog_app
+package com.example.blogApp
 
 import io.flutter.embedding.android.FlutterActivity
 

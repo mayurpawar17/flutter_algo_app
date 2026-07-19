@@ -1,4 +1,4 @@
-name: flutter_alog_app
+name: blogApp
 description: "A new Flutter project."
 publish_to: 'none'
 version: 1.0.0+1
@@ -8,8 +8,13 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
+#    state management
   flutter_bloc: ^9.1.1
-  equatable: ^2.0.8
+#  compare the object or state
+  equatable: ^2.1.0
+#  functional programming
+  fpdart: ^1.2.0
+  supabase_flutter: ^2.16.0
 
 dev_dependencies:
   flutter_test:
